@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 442" width="770" height="442" role="img" aria-labelledby="title">
+<title id="title">Speedup of each setup over the sequential version</title>
+<style>
+  text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; fill: #191919; }
+  .title { font-size: 16px; font-weight: 600; }
+  .quiet { fill: #666666; }
+  .surface { fill: #ffffff; }
+  .bar { fill: #257de0; }
+  .grid { stroke: #e7e7e7; }
+  .axis { stroke: #c2c2c2; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #efefef; }
+    .quiet { fill: #9c9c9c; }
+    .surface { fill: #191919; }
+    .bar { fill: #338ced; }
+    .grid { stroke: #303030; }
+    .axis { stroke: #474747; }
+  }
+</style>
+<rect class="surface" width="770" height="442" rx="6"/>
+<text class="title" x="20" y="30">Speedup over one thread</text>
+<text class="quiet" x="20" y="51">Median of repeated runs; higher is better. Hybrid is MPI ranks x OpenMP threads.</text>
+<line class="axis" x1="210.0" y1="78" x2="210.0" y2="408"/>
+<text class="quiet" x="210.0" y="428" text-anchor="middle">0x</text>
+<line class="grid" x1="376.7" y1="78" x2="376.7" y2="408"/>
+<text class="quiet" x="376.7" y="428" text-anchor="middle">1x</text>
+<line class="grid" x1="543.3" y1="78" x2="543.3" y2="408"/>
+<text class="quiet" x="543.3" y="428" text-anchor="middle">2x</text>
+<line class="grid" x1="710.0" y1="78" x2="710.0" y2="408"/>
+<text class="quiet" x="710.0" y="428" text-anchor="middle">3x</text>
+<text x="200" y="97.0" text-anchor="end">Sequential</text>
+<path class="bar" d="M210 84.0h162.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="383.7" y="97.0">1.00x</text>
+<text x="200" y="127.0" text-anchor="end">OpenCV threads only (8)</text>
+<path class="bar" d="M210 114.0h294.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="515.6" y="127.0">1.79x</text>
+<text x="200" y="157.0" text-anchor="end">OpenMP 1</text>
+<path class="bar" d="M210 144.0h165.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="386.7" y="157.0">1.02x</text>
+<text x="200" y="187.0" text-anchor="end">OpenMP 2</text>
+<path class="bar" d="M210 174.0h243.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="464.9" y="187.0">1.49x</text>
+<text x="200" y="217.0" text-anchor="end">OpenMP 4</text>
+<path class="bar" d="M210 204.0h358.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="579.7" y="217.0">2.18x</text>
+<text x="200" y="247.0" text-anchor="end">OpenMP 8</text>
+<path class="bar" d="M210 234.0h482.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="703.9" y="247.0">2.92x</text>
+<text x="200" y="277.0" text-anchor="end">Hybrid 2x1</text>
+<path class="bar" d="M210 264.0h258.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="479.3" y="277.0">1.57x</text>
+<text x="200" y="307.0" text-anchor="end">Hybrid 2x2</text>
+<path class="bar" d="M210 294.0h393.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="614.8" y="307.0">2.39x</text>
+<text x="200" y="337.0" text-anchor="end">Hybrid 2x4</text>
+<path class="bar" d="M210 324.0h421.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="642.4" y="337.0">2.55x</text>
+<text x="200" y="367.0" text-anchor="end">Hybrid 4x1</text>
+<path class="bar" d="M210 354.0h405.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="626.5" y="367.0">2.46x</text>
+<text x="200" y="397.0" text-anchor="end">Hybrid 4x2</text>
+<path class="bar" d="M210 384.0h390.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H210z"/>
+<text x="611.9" y="397.0">2.37x</text>
+</svg>
