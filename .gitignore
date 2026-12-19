@@ -1,0 +1,6 @@
+build/
+data/
+models/
+__pycache__/
+.vscode/
+*.mp4
